@@ -96,7 +96,7 @@
       <span class="flex w-fit items-center justify-center rounded-full bg-primary-500/20 text-base-900 py-[3px] px-2 lg:px-4 lg:py-1.5 font-semibold text-[10px] lg:text-xs"><span js-text="_block_kisw6962_text_1" class="inline-block">Privacy</span></span>                
     </div>
     <h1 class="text-2xl text-base-900 font-bold md:text-5xl md:leading-tight dark:text-base-50"><span>Privacy Policy</span></h1>
-    <p class="mt-4 text-base-900/70">Last updated: June 15, 2026</p>
+    <p class="mt-4 text-base-900/70">Last updated: December 30, 2026</p>
   </div>
   <!-- End Title -->
   
@@ -111,7 +111,10 @@
 
         <h2 class="text-lg font-semibold text-base-800 dark:text-base-200 mt-8">Data stored locally</h2>
         <p class="mt-4 text-base-900/70 dark:text-base-400">
-          SmartTab stores your settings, widget layout, to-do items, notes, passwords (encrypted), and preferences locally in your browser using Chrome storage. This data is not sent to our servers. If Chrome Sync is enabled, it may sync across your signed-in Chrome devices per Google's sync policies.
+          SmartTab stores your settings, widget layout, tasks, notes, habits, links, dates, good things and passwords in Chrome storage. This data is not sent to our servers. If Chrome sync is on, Google syncs it between the computers where you are signed in. Your own background photo stays on the computer where you added it.
+        </p>
+        <p class="mt-4 text-base-900/70 dark:text-base-400">
+          Entries in the Passwords widget are encrypted before they are saved, but the key is part of the extension. This protects them from a casual look, not from someone who can use your computer or your Chrome profile. For important accounts, please use a password manager.
         </p>
 
         <h2 class="text-lg font-semibold text-base-800 dark:text-base-200 mt-8">Optional permissions</h2>
@@ -127,13 +130,27 @@
           Widgets fetch public data from third-party services when you use them:
         </p>
         <ul class="text-base-900/70 dark:text-base-400">
-          <li>Weather — Open-Meteo and geolocation services</li>
-          <li>Stocks — Yahoo Finance</li>
-          <li>Cryptocurrency — CoinGecko</li>
-          <li>Gmail — Google Gmail API (only with your explicit OAuth consent)</li>
+          <li><strong>Weather</strong> — Open-Meteo receives approximate coordinates, or the city name you search for</li>
+          <li><strong>Approximate location</strong> — our service at finths.com, or geolocation-db.com when it is not available, estimates your city from the IP address of the request. It is used for the weather and public holidays, and saved only in your browser. You can choose a city yourself</li>
+          <li><strong>Public holidays</strong> — Nager.Date receives a country code</li>
+          <li><strong>Markets</strong> — Yahoo Finance and CoinGecko receive the symbols you follow</li>
+          <li><strong>News and Discover</strong> — Deutsche Welle, Hacker News (Algolia), Hugging Face, Spaceflight News, ESPN and Wikipedia</li>
+          <li><strong>Scores</strong> — ESPN receives the leagues you follow</li>
+          <li><strong>Site icons</strong> — Google's icon service receives the domain names of your quick links</li>
+          <li><strong>Search and Ask AI</strong> — what you type goes to the search engine or the assistant you chose, when you send it</li>
+          <li><strong>Email</strong> — the Gmail API, only with your consent</li>
+          <li><strong>Settings of the extension</strong> — a small public file on this website with the address of our location service</li>
         </ul>
         <p class="mt-4 text-base-900/70 dark:text-base-400">
-          These requests go directly from your browser to the respective services. We do not proxy or store this data on our servers.
+          These requests go directly from your browser to these services. As with any website, they see your IP address, and their own privacy policies apply.
+        </p>
+
+        <h2 class="text-lg font-semibold text-base-800 dark:text-base-200 mt-8">Gmail data and Limited Use</h2>
+        <p class="mt-4 text-base-900/70 dark:text-base-400">
+          The Email widget reads the sender, subject, date and a short preview of your latest messages with read-only access, and shows them on your new tab page. They are not sent to us or to anyone else. Removing the widget ends the access.
+        </p>
+        <p class="mt-4 text-base-900/70 dark:text-base-400">
+          The use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a> and the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" target="_blank" rel="noreferrer">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.
         </p>
 
         <h2 class="text-lg font-semibold text-base-800 dark:text-base-200 mt-8">What we do not do</h2>
