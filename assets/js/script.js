@@ -77,3 +77,26 @@ function protectEmail(emailElement, username) {
   
   return protectedEmail
 }
+
+
+// Promo video: replace the picture with the YouTube player on click.
+document.querySelectorAll(".promo-video").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return; // open YouTube in a new tab
+    event.preventDefault();
+
+    const box = document.createElement("div");
+    box.className = link.className;
+
+    const player = document.createElement("iframe");
+    player.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1&rel=0`;
+    player.title = "SmartTab video";
+    player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    player.allowFullscreen = true;
+    player.referrerPolicy = "strict-origin-when-cross-origin";
+
+    box.append(player);
+    link.replaceWith(box);
+    player.focus();
+  });
+});

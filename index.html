@@ -259,17 +259,23 @@
               <div
                 class="relative mt-16 flex flex-col gap-x-2 sm:gap-x-4 lg:gap-x-4 -bottom-8"
               >
-                <div class="w-3/4 mx-auto">
+                <!-- The YouTube player loads on click (assets/js/script.js), so it sets no cookies before that. -->
+                <a
+                  class="promo-video"
+                  href="https://youtu.be/qD-XIKHkjV8"
+                  data-video="qD-XIKHkjV8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Watch the SmartTab video (32 seconds)"
+                >
                   <img
-                    data-wow-duration="0.3s"
-                    js-animate="fadeInUp"
-                    data-wow-delay="0.4s"
-                    js-img-size="1020x450"
-                    class="w-full rounded-xl"
-                    src="https://cdn.lindoai.com/c/recjzjHs21R7oe9Yn/images/w3tc-_digital_product-_block_n2z73929_image_3.png"
-                    alt="SmartTab new tab dashboard with productivity widgets"
+                    src="assets/img/promo.webp"
+                    alt="SmartTab with a clock, quick links, weather, tasks, a picture of the day and a calendar"
+                    width="1280"
+                    height="800"
                   />
-                </div>
+                  <span class="promo-video-play" aria-hidden="true"></span>
+                </a>
                 <!-- End Col -->
               </div>
               <!-- End Grid -->
